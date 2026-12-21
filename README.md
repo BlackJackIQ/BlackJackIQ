@@ -1,6 +1,6 @@
 # Hi, I'm BlackJackIQ
 
-Linux systems engineering, kernel tuning, Rust CLI tooling, and GNOME Shell Wayland customization on Arch Linux.
+Personal bare-metal Linux R&D lab on **ASUS ZenBook Pro Duo UX581GV** (Arch Linux + GNOME Shell 51 Wayland) — engineered, benchmarked, and live-verified on real hardware.
 
 ## Featured Projects
 
