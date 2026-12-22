@@ -26,9 +26,9 @@ Personal bare-metal Linux R&D lab on **ASUS ZenBook Pro Duo UX581GV** and **HP 2
 <sub>`Pentium N4200 (4C/4T Goldmont)` · `Intel HD 505` · `16 GiB` · `Board 832E / Insyde F.72` · `linux-hp250g6-2xz15es`</sub>
 
 - **[`hp250g6-linux-stack`](https://github.com/BlackJackIQ/hp250g6-linux-stack)** [![CI](https://github.com/BlackJackIQ/hp250g6-linux-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/BlackJackIQ/hp250g6-linux-stack/actions/workflows/ci.yml) — Symmetric `ux581-linux-stack` port: unattended Arch Linux + GNOME 51 installer (zero `archinstall`), `Insyde F.72` `--no-variables` guard, `SynPS/2` touchpad preservation, Live ISO Wi-Fi/SSH handoff, `iwd` → `NetworkManager` migration, and upcoming `linux-hp250g6-2xz15es` (`-march=goldmont`) + `systemd-hp250g6`.
-- **`hp250g6-rs`** *(planned)* — `target-cpu=goldmont` port of `ux581-rs` (`hp250g6-coredump`, `hp250g6-early`, `hp250g6-rt`, `hp250g6-ops`, PGO + LLVM BOLT).
-- **`hp250g6-efi`** *(planned)* — Minimal `no_std` Rust `BOOTX64.EFI` fallback bootloader avoiding `Insyde F.72` NVRAM/Runtime quirks.
-- **`hp250g6-gnome-shell-51`** *(planned)* — Minimal single-display GNOME Shell 51 ESM extensions and PipeWire tuning.
+- **[`hp250g6-rs`](https://github.com/BlackJackIQ/hp250g6-rs)** (`v1.1.0`) [![CI](https://github.com/BlackJackIQ/hp250g6-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/BlackJackIQ/hp250g6-rs/actions/workflows/ci.yml) — 1:1 `target-cpu=goldmont` port of `ux581-rs` (`coredump`, `early` v2, `hw-tune` RAPL 15W + 4-core IRQ affinity, `igpu-stat`, `sys-ctl`, parallel `health` + `gjs` gate, `auto-update`, `why`/`witr`, `32` tests, `0` clippy).
+- **[`hp250g6-efi`](https://github.com/BlackJackIQ/hp250g6-efi)** (`v0.2.0`) [![CI](https://github.com/BlackJackIQ/hp250g6-efi/actions/workflows/ci.yml/badge.svg)](https://github.com/BlackJackIQ/hp250g6-efi/actions/workflows/ci.yml) — Minimal **`10.5 KB`** (`6.7 KB .text`) zero-dependency `no_std` Rust `BOOTX64.EFI` (`bootcfg.rs` + `\hp250g6-efi.cfg`, zero `RuntimeServices` reads, `Space`/`s`/`F8` fallback, `3.5s -> 119ms` loader phase).
+- **[`hp250g6-gnome-shell-51`](https://github.com/BlackJackIQ/hp250g6-gnome-shell-51)** (`v0.1.0`) [![CI](https://github.com/BlackJackIQ/hp250g6-gnome-shell-51/actions/workflows/ci.yml/badge.svg)](https://github.com/BlackJackIQ/hp250g6-gnome-shell-51/actions/workflows/ci.yml) — 4 single-screen GNOME Shell 51 ESM extensions (zero top-bar clutter, Libadwaita `prefs.js`, `2×2` Quick Settings, Light/Dark TN sync, background `MessageTray` updater).
 
 </td>
 </tr>
